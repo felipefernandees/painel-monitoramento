@@ -1,0 +1,5 @@
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=cole-a-service-role-key
+SESSION_SECRET=gere-um-valor-aleatorio
+SETUP_CODE=gere-um-codigo-de-primeiro-acesso
+AGENT_TOKEN=gere-um-token-pro-claude

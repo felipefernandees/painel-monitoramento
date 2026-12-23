@@ -1,0 +1,567 @@
+{
+ "nodes": [
+  {
+   "id": "z0",
+   "type": "zona",
+   "position": {
+    "x": 1186,
+    "y": -123
+   },
+   "width": 912,
+   "height": 480,
+   "zIndex": -1,
+   "data": {
+    "t": "Bancos de dados",
+    "sub": "onde os sistemas guardam os dados",
+    "cor": "#34c759",
+    "tx": "#1f8a3e"
+   }
+  },
+  {
+   "id": "z1",
+   "type": "zona",
+   "position": {
+    "x": -63,
+    "y": 444
+   },
+   "width": 1060,
+   "height": 700,
+   "zIndex": -1,
+   "data": {
+    "t": "Meus sistemas",
+    "sub": "o que está no ar e tem usuário",
+    "cor": "#007aff",
+    "tx": "#0062cc"
+   }
+  },
+  {
+   "id": "z2",
+   "type": "zona",
+   "position": {
+    "x": 1140,
+    "y": 460
+   },
+   "width": 1280,
+   "height": 640,
+   "zIndex": -1,
+   "data": {
+    "t": "Máquinas",
+    "sub": "onde você e as IAs trabalham",
+    "cor": "#8e8e93",
+    "tx": "#636366"
+   }
+  },
+  {
+   "id": "z3",
+   "type": "zona",
+   "position": {
+    "x": 1180,
+    "y": 1200
+   },
+   "width": 820,
+   "height": 560,
+   "zIndex": -1,
+   "data": {
+    "t": "IA",
+    "sub": "assinaturas e chaves de IA",
+    "cor": "#af52de",
+    "tx": "#8e3bb8"
+   }
+  },
+  {
+   "id": "z4",
+   "type": "zona",
+   "position": {
+    "x": 220,
+    "y": 1880
+   },
+   "width": 820,
+   "height": 430,
+   "zIndex": -1,
+   "data": {
+    "t": "Hospedagem",
+    "sub": "onde os sistemas ficam no ar",
+    "cor": "#ac8e68",
+    "tx": "#7d6748"
+   }
+  },
+  {
+   "id": "z5",
+   "type": "zona",
+   "position": {
+    "x": 2120,
+    "y": 1250
+   },
+   "width": 980,
+   "height": 560,
+   "zIndex": -1,
+   "data": {
+    "t": "Servidores e automação",
+    "sub": "VPS e o que roda nela",
+    "cor": "#ff3b30",
+    "tx": "#c4271d"
+   }
+  },
+  {
+   "id": "z6",
+   "type": "zona",
+   "position": {
+    "x": 2600,
+    "y": 460
+   },
+   "width": 700,
+   "height": 520,
+   "zIndex": -1,
+   "data": {
+    "t": "Canais",
+    "sub": "por onde você fala com o público",
+    "cor": "#ff2d55",
+    "tx": "#d1193f"
+   }
+  },
+  {
+   "id": "z7",
+   "type": "zona",
+   "position": {
+    "x": 1180,
+    "y": 1850
+   },
+   "width": 820,
+   "height": 460,
+   "zIndex": -1,
+   "data": {
+    "t": "Bancada",
+    "sub": "ferramenta nova entra aqui até ganhar um lugar",
+    "cor": "#8944ab",
+    "tx": "#6d2f8d"
+   }
+  },
+  {
+   "id": "banco",
+   "type": "obj",
+   "position": {
+    "x": 1398,
+    "y": 177
+   },
+   "data": {
+    "g": [
+     "pessoal",
+     "empresa"
+    ],
+    "faz": [
+     "dados"
+    ],
+    "desc": "Exemplo: troque pelo seu banco",
+    "status": "no ar",
+    "n": "Supabase",
+    "ic": "supabase",
+    "tipo": "banco",
+    "tec": "Postgres",
+    "plano": "Free",
+    "custo": 0
+   }
+  },
+  {
+   "id": "site",
+   "type": "obj",
+   "position": {
+    "x": 40,
+    "y": 560
+   },
+   "data": {
+    "g": [
+     "empresa"
+    ],
+    "faz": [
+     "venda"
+    ],
+    "desc": "Exemplo: sua página de vendas",
+    "status": "no ar",
+    "n": "Site / landing page",
+    "ic": "link",
+    "tipo": "sistema",
+    "tec": "HTML",
+    "url": "seusite.com"
+   }
+  },
+  {
+   "id": "app",
+   "type": "obj",
+   "position": {
+    "x": 380,
+    "y": 560
+   },
+   "data": {
+    "g": [
+     "clientes"
+    ],
+    "faz": [
+     "dados"
+    ],
+    "desc": "Exemplo: sistema que seus clientes usam",
+    "status": "no ar",
+    "n": "App de clientes",
+    "ic": "lista",
+    "tipo": "sistema",
+    "tec": "Next.js"
+   }
+  },
+  {
+   "id": "painel",
+   "type": "obj",
+   "position": {
+    "x": 40,
+    "y": 820
+   },
+   "data": {
+    "g": [
+     "pessoal"
+    ],
+    "faz": [],
+    "desc": "Exemplo: painel só seu",
+    "status": "no ar",
+    "n": "Painel interno",
+    "ic": "metricas",
+    "tipo": "sistema",
+    "tec": "Next.js"
+   }
+  },
+  {
+   "id": "pc",
+   "type": "obj",
+   "position": {
+    "x": 1445,
+    "y": 550
+   },
+   "data": {
+    "g": [],
+    "faz": [],
+    "desc": "Onde o Claude Code roda",
+    "status": "no ar",
+    "n": "Meu computador",
+    "ic": "apple",
+    "tipo": "maquina",
+    "tec": "16 GB",
+    "forma": "macbook"
+   }
+  },
+  {
+   "id": "claude",
+   "type": "obj",
+   "position": {
+    "x": 1290,
+    "y": 1290
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "conversa",
+     "agentes"
+    ],
+    "desc": "O motor principal",
+    "status": "no ar",
+    "n": "Claude",
+    "ic": "claude",
+    "tipo": "ia",
+    "tec": "Anthropic",
+    "plano": "Pro",
+    "custo": 20
+   }
+  },
+  {
+   "id": "openai",
+   "type": "obj",
+   "position": {
+    "x": 1600,
+    "y": 1290
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "conversa"
+    ],
+    "desc": "Exemplo: segunda IA",
+    "status": "no ar",
+    "n": "ChatGPT",
+    "ic": "openai",
+    "tipo": "ia",
+    "tec": "OpenAI",
+    "plano": "Plus",
+    "custo": 20
+   }
+  },
+  {
+   "id": "vercel",
+   "type": "obj",
+   "position": {
+    "x": 290,
+    "y": 1975
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "hospeda"
+    ],
+    "desc": "Hospeda os sistemas Next.js",
+    "status": "no ar",
+    "n": "Vercel",
+    "ic": "vercel",
+    "tipo": "hospedagem",
+    "tec": "Vercel",
+    "plano": "Hobby",
+    "custo": 0
+   }
+  },
+  {
+   "id": "cloudflare",
+   "type": "obj",
+   "position": {
+    "x": 640,
+    "y": 1975
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "hospeda"
+    ],
+    "desc": "Domínio e este painel",
+    "status": "no ar",
+    "n": "Cloudflare",
+    "ic": "cloudflare",
+    "tipo": "hospedagem",
+    "tec": "Cloudflare",
+    "plano": "Free",
+    "custo": 0
+   }
+  },
+  {
+   "id": "vps",
+   "type": "obj",
+   "position": {
+    "x": 2190,
+    "y": 1345
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "hospeda"
+    ],
+    "desc": "Exemplo: 2 vCPU · 4 GB",
+    "status": "no ar",
+    "n": "VPS",
+    "ic": "hetzner",
+    "tipo": "servidor",
+    "tec": "Hetzner",
+    "plano": "CX22",
+    "custo": 5
+   }
+  },
+  {
+   "id": "n8n",
+   "type": "obj",
+   "position": {
+    "x": 2560,
+    "y": 1345
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "liga",
+     "rotina"
+    ],
+    "desc": "Automações que ligam um sistema no outro",
+    "status": "no ar",
+    "n": "n8n",
+    "ic": "n8n",
+    "tipo": "automacao",
+    "tec": "n8n"
+   }
+  },
+  {
+   "id": "whats",
+   "type": "obj",
+   "position": {
+    "x": 2680,
+    "y": 560
+   },
+   "data": {
+    "g": [
+     "empresa"
+    ],
+    "faz": [
+     "whats"
+    ],
+    "desc": "Exemplo: API de WhatsApp",
+    "status": "no ar",
+    "n": "WhatsApp",
+    "ic": "uazapi",
+    "tipo": "canal",
+    "tec": "uazapi"
+   }
+  },
+  {
+   "id": "insta",
+   "type": "obj",
+   "position": {
+    "x": 2680,
+    "y": 760
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "publica"
+    ],
+    "desc": "Exemplo: seu perfil",
+    "status": "no ar",
+    "n": "Instagram",
+    "ic": "instagram",
+    "tipo": "canal",
+    "tec": "Meta"
+   }
+  },
+  {
+   "id": "github",
+   "type": "obj",
+   "position": {
+    "x": 2190,
+    "y": 1600
+   },
+   "data": {
+    "g": [],
+    "faz": [
+     "dados"
+    ],
+    "desc": "Onde mora o código",
+    "status": "no ar",
+    "n": "GitHub",
+    "ic": "github",
+    "tipo": "servico",
+    "tec": "Git",
+    "plano": "Free",
+    "custo": 0
+   }
+  },
+  {
+   "id": "teste",
+   "type": "obj",
+   "position": {
+    "x": 1290,
+    "y": 1960
+   },
+   "data": {
+    "g": [],
+    "faz": [],
+    "desc": "Exemplo: algo que você está testando",
+    "status": "teste",
+    "n": "Ferramenta em teste",
+    "tipo": "ferramenta"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "linha",
+   "source": "site",
+   "target": "banco",
+   "data": {
+    "r": "dados"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "linha",
+   "source": "app",
+   "target": "banco",
+   "data": {
+    "r": "dados"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "linha",
+   "source": "painel",
+   "target": "banco",
+   "data": {
+    "r": "dados"
+   }
+  },
+  {
+   "id": "h1",
+   "type": "linha",
+   "source": "site",
+   "target": "vercel",
+   "data": {
+    "r": "hospeda",
+    "host": true
+   }
+  },
+  {
+   "id": "h2",
+   "type": "linha",
+   "source": "app",
+   "target": "vercel",
+   "data": {
+    "r": "hospeda",
+    "host": true
+   }
+  },
+  {
+   "id": "h3",
+   "type": "linha",
+   "source": "painel",
+   "target": "cloudflare",
+   "data": {
+    "r": "hospeda",
+    "host": true
+   }
+  },
+  {
+   "id": "e4",
+   "type": "linha",
+   "source": "n8n",
+   "target": "vps",
+   "data": {
+    "r": "roda em"
+   }
+  },
+  {
+   "id": "e5",
+   "type": "linha",
+   "source": "n8n",
+   "target": "banco",
+   "data": {
+    "r": "grava"
+   }
+  },
+  {
+   "id": "e6",
+   "type": "linha",
+   "source": "whats",
+   "target": "n8n",
+   "data": {
+    "r": "avisa"
+   }
+  },
+  {
+   "id": "e7",
+   "type": "linha",
+   "source": "claude",
+   "target": "pc",
+   "data": {
+    "r": "roda em"
+   }
+  }
+ ],
+ "achados": [
+  {
+   "t": "Conferir",
+   "n": "Exemplo de achado",
+   "x": "Achado é um aviso ligado a peças: risco, algo pra limpar, unificar ou conferir. Apague este quando montar o seu.",
+   "ids": [
+    "banco",
+    "app"
+   ]
+  }
+ ]
+}
